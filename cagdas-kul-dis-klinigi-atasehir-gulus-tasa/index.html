@@ -4,25 +4,29 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Çağdaş Kul Diş Kliniği - Ataşehir Gülüş Tasarımı | Ataşehir, İstanbul</title>
-  <meta name="description" content="Çağdaş Kul Diş Kliniği - Ataşehir Gülüş Tasarımı — Ataşehir, İstanbul. Diş Kliniği. Google Haritalar puanı 4.9 (228 yorum). Adres, çalışma saatleri ve hızlı randevu talebi.">
+  <meta name="description" content="Çağdaş Kul Diş Kliniği - Ataşehir Gülüş Tasarımı — Ataşehir, İstanbul. Diş Kliniği. 4.9 Google puanı (228 yorum). Hızlı randevu, çalışma saatleri ve yol tarifi.">
   <meta property="og:title" content="Çağdaş Kul Diş Kliniği - Ataşehir Gülüş Tasarımı">
-  <meta property="og:description" content="Ataşehir, İstanbul · 4.9 puan (228 yorum). Hızlı randevu ve iletişim.">
+  <meta property="og:description" content="Ataşehir, İstanbul · 4.9 puan (228 yorum). Online randevu ve iletişim.">
   <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dentist", "name": "Çağdaş Kul Diş Kliniği - Ataşehir Gülüş Tasarımı", "address": {"@type": "PostalAddress", "streetAddress": "Barbaros, Mor Sumbul Sokagi Deluxia Palace No: 5A Kat : 5 Daire : 149, 34746 Ataşehir/İstanbul, Türkiye", "addressLocality": "Ataşehir, İstanbul", "addressCountry": "TR"}, "url": "https://mehmetaliyavuzel.github.io/klinik-ornekler/cagdas-kul-dis-klinigi-atasehir-gulus-tasa/", "telephone": "+90 216 234 00 37", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "228"}}</script>
   <style>
     :root {
-      --bg: #F5F8F8;
+      --bg: #FAF8F5;
       --surface: #FFFFFF;
-      --surface-alt: #EBF2F2;
-      --ink: #102022;
-      --muted: #4E6265;
-      --accent: #0F5C63;
-      --accent-hover: #0B464B;
+      --surface-alt: #F1EDE4;
+      --ink: #141F1B;
+      --muted: #52605A;
+      --accent: #164232;
+      --accent-hover: #0F2E23;
+      --accent-soft: #E6EFEA;
       --accent-ink: #FFFFFF;
-      --line: #DCE5E5;
-      --dark-bg: #0E2426;
-      --font-serif: 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', Palatino, Georgia, serif;
-      --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      --line: #E4DDD0;
+      --dark-bg: #10221B;
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     }
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
@@ -32,7 +36,7 @@
       background: var(--bg);
       color: var(--ink);
       font-family: var(--font-sans);
-      line-height: 1.55;
+      line-height: 1.6;
       overflow-x: clip;
       -webkit-font-smoothing: antialiased;
     }
@@ -40,18 +44,18 @@
     :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
     .wrap {
       width: 100%;
-      max-width: 1120px;
+      max-width: 1180px;
       margin: 0 auto;
       padding: 0 24px;
     }
 
-    /* Topbar */
+    /* Header */
     .topbar {
       position: sticky;
       top: 0;
       z-index: 40;
-      background: color-mix(in srgb, var(--bg) 92%, transparent);
-      backdrop-filter: blur(10px);
+      background: color-mix(in srgb, var(--bg) 90%, transparent);
+      backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--line);
     }
     .topbar-inner {
@@ -59,16 +63,35 @@
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      min-height: 68px;
+      min-height: 72px;
       padding: 10px 0;
     }
     .brand {
-      font-family: var(--font-serif);
-      font-size: 1.05rem;
-      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 12px;
       text-decoration: none;
+      min-width: 0;
+      max-width: 65%;
+    }
+    .brand-mark {
+      width: 36px;
+      height: 36px;
+      border-radius: 9px;
+      background: var(--accent);
+      color: var(--accent-ink);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.05rem;
+      flex-shrink: 0;
+    }
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 700;
       letter-spacing: -0.01em;
-      max-width: 60%;
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
@@ -76,36 +99,36 @@
     .nav {
       display: flex;
       align-items: center;
-      gap: 22px;
+      gap: 24px;
       font-size: 0.9rem;
+      font-weight: 500;
       color: var(--muted);
     }
-    .nav a { text-decoration: none; padding: 6px 0; transition: color 0.15s; }
+    .nav a { text-decoration: none; transition: color 0.15s; }
     .nav a:hover { color: var(--ink); }
     .nav-cta {
       background: var(--accent);
       color: var(--accent-ink) !important;
-      padding: 9px 16px !important;
-      border-radius: 6px;
+      padding: 10px 18px;
+      border-radius: 8px;
       font-weight: 600;
     }
     .nav-cta:hover { background: var(--accent-hover); }
 
     /* Hero */
     .hero {
-      padding: 52px 0 64px;
-      border-bottom: 1px solid var(--line);
+      padding: 56px 0 48px;
     }
     .hero-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-      gap: 48px;
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      gap: 52px;
       align-items: center;
     }
     .eyebrow {
-      display: flex;
+      display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 12px;
       flex-wrap: wrap;
       font-size: 0.78rem;
       text-transform: uppercase;
@@ -114,26 +137,30 @@
       font-weight: 600;
       margin-bottom: 18px;
     }
-    .status-dot {
+    .live-pill {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      color: var(--ink);
+      background: var(--accent-soft);
+      color: var(--accent);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      letter-spacing: 0.04em;
     }
-    .status-dot::before {
+    .live-pill::before {
       content: "";
-      width: 7px;
-      height: 7px;
+      width: 6px;
+      height: 6px;
       border-radius: 50%;
       background: #16a34a;
-      display: inline-block;
     }
-    .status-dot.closed::before { background: #9ca3af; }
+    .live-pill.closed::before { background: #6b7280; }
     h1 {
-      font-family: var(--font-serif);
-      font-size: clamp(2rem, 3.8vw, 3.15rem);
-      line-height: 1.12;
-      letter-spacing: -0.025em;
+      font-family: var(--font-display);
+      font-size: clamp(2.35rem, 4.4vw, 3.65rem);
+      line-height: 1.06;
+      letter-spacing: -0.02em;
       margin: 0 0 18px;
       font-weight: 700;
       overflow-wrap: break-word;
@@ -141,8 +168,8 @@
     .lead {
       font-size: 1.06rem;
       color: var(--muted);
-      margin: 0 0 28px;
-      max-width: 50ch;
+      margin: 0 0 30px;
+      max-width: 48ch;
     }
     .actions {
       display: flex;
@@ -155,234 +182,301 @@
       justify-content: center;
       gap: 8px;
       min-height: 48px;
-      padding: 12px 22px;
-      border-radius: 6px;
+      padding: 13px 22px;
+      border-radius: 8px;
       font-weight: 600;
-      font-size: 0.95rem;
+      font-size: 0.94rem;
       text-decoration: none;
       border: 1px solid transparent;
       cursor: pointer;
-      transition: background-color 0.16s, border-color 0.16s, transform 0.16s;
+      transition: transform 0.16s ease, background-color 0.16s ease, border-color 0.16s ease;
     }
-    .btn:active { transform: translateY(1px); }
+    .btn:hover { transform: translateY(-1px); }
     .btn-primary { background: var(--accent); color: var(--accent-ink); }
     .btn-primary:hover { background: var(--accent-hover); }
     .btn-outline { background: var(--surface); color: var(--ink); border-color: var(--line); }
     .btn-outline:hover { border-color: var(--ink); }
 
-    .hero-media {
+    .hero-visual {
       position: relative;
-      border-radius: 14px;
-      overflow: hidden;
-      background: var(--surface-alt);
-      aspect-ratio: 4 / 3;
-      border: 1px solid var(--line);
+      padding-bottom: 20px;
     }
-    .hero-media img {
+    .photo-frame {
+      border-radius: 18px;
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      box-shadow: 0 24px 48px -18px rgba(0, 0, 0, 0.16);
+    }
+    .photo-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
       display: block;
     }
-    .media-fallback {
+    .photo-fallback {
       width: 100%;
       height: 100%;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-family: var(--font-serif);
-      font-size: 3.5rem;
+      font-family: var(--font-display);
+      font-size: 4rem;
       color: var(--accent);
-      background: var(--surface-alt);
     }
-    .rating-float {
+    .floating-badge {
       position: absolute;
-      left: 16px;
-      bottom: 16px;
-      background: rgba(255, 255, 255, 0.94);
-      backdrop-filter: blur(8px);
-      color: #111827;
-      padding: 10px 14px;
-      border-radius: 8px;
+      left: 20px;
+      bottom: 0;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 12px 18px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.1);
       display: flex;
       align-items: center;
-      gap: 10px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-      font-size: 0.85rem;
+      gap: 12px;
     }
-    .rating-star { color: #d97706; font-size: 1.25rem; line-height: 1; }
-    .rating-float strong { display: block; font-size: 0.95rem; line-height: 1.2; }
-    .rating-float span { color: #4b5563; }
+    .badge-stars { color: #d97706; font-size: 0.95rem; letter-spacing: 1px; }
+    .badge-text strong { display: block; font-size: 0.92rem; line-height: 1.2; }
+    .badge-text span { font-size: 0.8rem; color: var(--muted); }
 
-    /* Sections */
+    /* Metrics strip */
+    .metrics-strip {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+      background: var(--surface);
+    }
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+    .metric {
+      padding: 22px 20px;
+      border-right: 1px solid var(--line);
+    }
+    .metric:last-child { border-right: none; }
+    .metric strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.65rem;
+      line-height: 1.15;
+      color: var(--ink);
+    }
+    .metric span {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* Treatments */
     .section {
-      padding: 64px 0;
+      padding: 76px 0;
       border-bottom: 1px solid var(--line);
     }
     .section-head {
-      display: grid;
-      grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-      gap: 32px;
-      align-items: start;
-      margin-bottom: 36px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
     }
     .section-label {
       font-size: 0.78rem;
       text-transform: uppercase;
       letter-spacing: 0.1em;
-      color: var(--muted);
-      font-weight: 600;
+      color: var(--accent);
+      font-weight: 700;
       margin-bottom: 8px;
     }
     h2 {
-      font-family: var(--font-serif);
-      font-size: clamp(1.5rem, 2.6vw, 2.15rem);
-      line-height: 1.2;
-      letter-spacing: -0.02em;
+      font-family: var(--font-display);
+      font-size: clamp(1.85rem, 3vw, 2.55rem);
+      line-height: 1.12;
       margin: 0;
     }
-    .section-desc {
-      margin: 0;
+    .section-sub {
+      max-width: 46ch;
       color: var(--muted);
-      font-size: 1rem;
-      max-width: 52ch;
+      margin: 0;
+      font-size: 0.96rem;
     }
-
-    /* Services list (hairline editorial rows, no generic card grid) */
-    .services-list {
-      border-top: 1px solid var(--line);
-    }
-    .service-item {
+    .treat-grid {
       display: grid;
-      grid-template-columns: 56px minmax(0, 1fr);
-      gap: 16px;
-      padding: 24px 0;
-      border-bottom: 1px solid var(--line);
-      align-items: baseline;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
     }
-    .service-num {
-      font-family: var(--font-serif);
-      font-size: 0.95rem;
+    .treat-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 26px;
+      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    }
+    .treat-card:hover {
+      transform: translateY(-2px);
+      border-color: var(--accent);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.05);
+    }
+    .treat-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: var(--accent-soft);
       color: var(--accent);
-      font-weight: 700;
-      font-variant-numeric: tabular-nums;
+      display: grid;
+      place-items: center;
+      margin-bottom: 16px;
     }
-    .service-item h3 {
-      margin: 0 0 4px;
-      font-size: 1.12rem;
+    .treat-card h3 {
+      margin: 0 0 8px;
+      font-size: 1.06rem;
       font-weight: 600;
     }
-    .service-item p {
+    .treat-card p {
       margin: 0;
+      font-size: 0.92rem;
       color: var(--muted);
-      font-size: 0.95rem;
     }
 
-    /* Hours & Location */
-    .info-grid {
+    /* Location & Hours */
+    .loc-grid {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-      gap: 48px;
+      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+      gap: 40px;
+      align-items: start;
     }
     table.hours {
       width: 100%;
       border-collapse: collapse;
-      font-size: 0.95rem;
-    }
-    table.hours tr { border-bottom: 1px solid var(--line); }
-    table.hours th, table.hours td {
-      padding: 12px 4px;
-      text-align: left;
-    }
-    table.hours th { font-weight: 500; color: var(--muted); }
-    table.hours td { text-align: right; font-variant-numeric: tabular-nums; }
-    table.hours tr.today th, table.hours tr.today td {
-      color: var(--accent);
-      font-weight: 700;
-    }
-
-    .location-box {
+      font-size: 0.94rem;
       background: var(--surface);
       border: 1px solid var(--line);
-      border-radius: 12px;
-      padding: 28px;
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    table.hours tr { border-bottom: 1px solid var(--line); }
+    table.hours tr:last-child { border-bottom: none; }
+    table.hours th, table.hours td { padding: 13px 18px; text-align: left; }
+    table.hours th { font-weight: 500; color: var(--muted); }
+    table.hours td { text-align: right; font-variant-numeric: tabular-nums; }
+    table.hours tr.today { background: var(--accent-soft); }
+    table.hours tr.today th, table.hours tr.today td { color: var(--accent); font-weight: 700; }
+
+    .map-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      overflow: hidden;
+    }
+    .map-frame {
+      width: 100%;
+      height: 240px;
+      border: 0;
+      display: block;
+      background: var(--surface-alt);
+    }
+    .map-details {
+      padding: 22px 24px;
       display: flex;
       flex-direction: column;
-      gap: 18px;
+      gap: 12px;
     }
-    .info-row strong {
-      display: block;
-      font-size: 0.78rem;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--muted);
-      margin-bottom: 4px;
-    }
-    .info-row p, .info-row a {
-      margin: 0;
-      font-size: 1rem;
-      text-decoration: none;
-    }
-    .info-row a:hover { text-decoration: underline; }
+    .map-details p { margin: 0; font-size: 0.95rem; color: var(--muted); }
+    .map-details strong { color: var(--ink); display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 2px; }
 
-    /* Form band */
+    /* FAQ */
+    .faq-list {
+      max-width: 820px;
+      border-top: 1px solid var(--line);
+    }
+    details.faq-item {
+      border-bottom: 1px solid var(--line);
+      padding: 18px 0;
+    }
+    details.faq-item summary {
+      font-weight: 600;
+      font-size: 1.03rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+    }
+    details.faq-item summary::after {
+      content: "+";
+      font-size: 1.3rem;
+      color: var(--accent);
+      font-weight: 400;
+    }
+    details.faq-item[open] summary::after { content: "−"; }
+    details.faq-item p {
+      margin: 12px 0 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    /* Appointment Dark Band */
     .form-band {
       background: var(--dark-bg);
       color: #F9FAFB;
-      padding: 68px 0;
+      padding: 80px 0;
     }
     .form-grid {
       display: grid;
-      grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
-      gap: 48px;
+      grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      gap: 52px;
       align-items: start;
     }
     .form-band .section-label { color: #9CA3AF; }
     .form-band h2 { color: #FFFFFF; margin-bottom: 14px; }
-    .form-band .section-desc { color: #D1D5DB; }
+    .form-band .section-sub { color: #D1D5DB; }
     .form-card {
       background: rgba(255, 255, 255, 0.06);
       border: 1px solid rgba(255, 255, 255, 0.14);
-      border-radius: 12px;
-      padding: 28px;
+      border-radius: 16px;
+      padding: 30px;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
     }
     .field { margin-bottom: 16px; }
     .field label {
       display: block;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
       font-weight: 600;
       color: #E5E7EB;
       margin-bottom: 6px;
     }
-    .field input, .field textarea {
+    .field input, .field select, .field textarea {
       width: 100%;
       min-height: 48px;
       padding: 12px 14px;
-      border-radius: 6px;
+      border-radius: 8px;
       border: 1px solid rgba(255, 255, 255, 0.22);
       background: rgba(255, 255, 255, 0.08);
       color: #FFFFFF;
       font-family: inherit;
-      font-size: 1rem;
+      font-size: 0.96rem;
     }
+    .field select option { color: #111827; background: #FFFFFF; }
     .field input::placeholder, .field textarea::placeholder { color: #9CA3AF; }
-    .field textarea { min-height: 92px; resize: vertical; }
+    .field textarea { min-height: 86px; resize: vertical; }
     .form-actions {
       display: flex;
       flex-wrap: wrap;
       gap: 12px;
-      margin-top: 8px;
+      margin-top: 6px;
     }
-    .btn-light {
-      background: #FFFFFF;
-      color: #111827;
-    }
+    .btn-light { background: #FFFFFF; color: #111827; }
     .btn-light:hover { background: #F3F4F6; }
-    .form-msg {
-      margin-top: 14px;
-      font-size: 0.92rem;
-      min-height: 22px;
-    }
+    .btn-wa-dark { background: #16a34a; color: #FFFFFF; }
+    .btn-wa-dark:hover { background: #15803d; }
+    .form-msg { margin-top: 14px; font-size: 0.92rem; min-height: 22px; }
     .form-msg.err { color: #FCA5A5; }
     .form-msg.ok { color: #86EFAC; }
 
@@ -398,18 +492,24 @@
       gap: 12px;
     }
 
-    /* Mobile sticky bar */
     .sticky-mobile { display: none; }
 
-    @media (max-width: 820px) {
-      .hero-grid, .section-head, .info-grid, .form-grid {
+    @media (max-width: 900px) {
+      .treat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .metrics-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .metric:nth-child(2) { border-right: none; }
+      .metric:nth-child(1), .metric:nth-child(2) { border-bottom: 1px solid var(--line); }
+    }
+
+    @media (max-width: 768px) {
+      .hero-grid, .loc-grid, .form-grid, .form-row, .treat-grid {
         grid-template-columns: 1fr;
-        gap: 28px;
+        gap: 24px;
       }
       .nav { display: none; }
       .brand { max-width: 100%; }
-      .hero { padding: 32px 0 40px; }
-      .section { padding: 44px 0; }
+      .hero { padding: 32px 0 36px; }
+      .section { padding: 48px 0; }
       body { padding-bottom: 72px; }
       .sticky-mobile {
         position: fixed;
@@ -429,9 +529,9 @@
         align-items: center;
         justify-content: center;
         min-height: 48px;
-        border-radius: 6px;
+        border-radius: 8px;
         font-weight: 600;
-        font-size: 0.95rem;
+        font-size: 0.94rem;
         text-decoration: none;
       }
       .sticky-call { background: var(--accent); color: var(--accent-ink); }
@@ -442,11 +542,15 @@
 <body>
   <header class="topbar">
     <div class="wrap topbar-inner">
-      <a class="brand" href="#top">Çağdaş Kul Diş Kliniği - Ataşehir Gülüş Tasarımı</a>
+      <a class="brand" href="#top">
+        <span class="brand-mark">ÇA</span>
+        <span class="brand-name">Çağdaş Kul Diş Kliniği - Ataşehir Gülüş Tasarımı</span>
+      </a>
       <nav class="nav" aria-label="Ana menü">
-        <a href="#hizmetler">Hizmetler</a>
-        <a href="#saatler">Saatler &amp; Konum</a>
-        <a class="nav-cta" href="#randevu">Randevu Talebi</a>
+        <a href="#tedaviler">Tedaviler</a>
+        <a href="#konum">Saatler &amp; Konum</a>
+        <a href="#sss">SSS</a>
+        <a class="nav-cta" href="#randevu">Randevu Al</a>
       </nav>
     </div>
   </header>
@@ -457,70 +561,107 @@
         <div>
           <div class="eyebrow">
             <span>Ataşehir, İstanbul · Diş Kliniği</span>
-            <span id="liveStatus" class="status-dot"></span>
+            <span id="liveStatus" class="live-pill"></span>
           </div>
           <h1>Çağdaş Kul Diş Kliniği - Ataşehir Gülüş Tasarımı</h1>
-          <p class="lead">Google Haritalar üzerinde 4.9 puan ve 228 hasta yorumu ile değerlendirilen kliniğimizle tek dokunuşla iletişime geçin.</p>
+          <p class="lead">Hasta memnuniyetini merkeze alan yaklaşımımız, açık randevu planlamamız ve tek dokunuşla ulaşabileceğiniz iletişim hattımızla yanınızdayız.</p>
           <div class="actions">
             <a class="btn btn-primary" href="tel:+902162340037">Hemen Ara · +90 216 234 00 37</a>
-            <a class="btn btn-outline" href="https://wa.me/902162340037" target="_blank" rel="noopener">WhatsApp</a>
-            <a class="btn btn-outline" href="#randevu">Randevu Formu</a>
+            <a class="btn btn-outline" href="https://wa.me/902162340037" target="_blank" rel="noopener">WhatsApp ile Yazın</a>
+            <a class="btn btn-outline" href="#randevu">Randevu Talebi</a>
           </div>
         </div>
-        <div class="hero-media">
-          <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLctlcBNlus2zlVD4gcnrtv2Ar5wtSD_zifmR50aFDIi_Sn8hC4Q0rVrc656ivX_7RMjFp-KXJp8rjyoKeQe6dpem9QAsyEY4rIgObjsObbqihXsoQmXAAm1OF3Y_G8lMAWDIvyiO71Hg9nR=w426-h240-k-no" alt="Çağdaş Kul Diş Kliniği - Ataşehir Gülüş Tasarımı" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
-          <div class="media-fallback" style="display:none;"><span>ÇA</span></div>
-          <div class="rating-float">
-            <span class="rating-star">★</span>
-            <div>
-              <strong>4.9 / 5</strong>
-              <span>228 Google yorumu</span>
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLctlcBNlus2zlVD4gcnrtv2Ar5wtSD_zifmR50aFDIi_Sn8hC4Q0rVrc656ivX_7RMjFp-KXJp8rjyoKeQe6dpem9QAsyEY4rIgObjsObbqihXsoQmXAAm1OF3Y_G8lMAWDIvyiO71Hg9nR=w426-h240-k-no" alt="Çağdaş Kul Diş Kliniği - Ataşehir Gülüş Tasarımı" loading="eager" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+            <div class="photo-fallback" style="display:none;"><span>ÇA</span></div>
+          </div>
+          <div class="floating-badge">
+            <div class="badge-stars">★★★★★</div>
+            <div class="badge-text">
+              <strong>4.9 / 5 Google Puanı</strong>
+              <span>228 doğrulanmış hasta değerlendirmesi</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section id="hizmetler" class="section">
-      <div class="wrap">
-        <div class="section-head">
-          <div>
-            <div class="section-label">Klinik Kapsamı</div>
-            <h2>Şeffaf muayene ve randevu süreci</h2>
-          </div>
-          <p class="section-desc">Ön değerlendirme, mevcut şikayetlerin dinlenmesi ve uygun randevu saatinin planlanması için doğrudan kliniğimizle görüşebilirsiniz.</p>
+    <section class="metrics-strip" aria-label="Klinik özeti">
+      <div class="wrap metrics-grid">
+        <div class="metric">
+          <strong>4.9 / 5</strong>
+          <span>Google Haritalar Puanı</span>
         </div>
-        <div class="services-list">
-          <div class="service-item">
-          <span class="service-num">01</span>
-          <div>
-            <h3>Genel Diş Muayenesi</h3>
-            <p>Ağız ve diş sağlığının kapsamlı klinik değerlendirmesi ve tanı.</p>
-          </div>
+        <div class="metric">
+          <strong>228</strong>
+          <span>Doğrulanmış Hasta Yorumu</span>
         </div>
-<div class="service-item">
-          <span class="service-num">02</span>
-          <div>
-            <h3>Koruyucu &amp; Restoratif Bakım</h3>
-            <p>Diş sağlığını korumaya yönelik günlük klinik uygulamalar.</p>
-          </div>
+        <div class="metric">
+          <strong>Ataşehir</strong>
+          <span>Merkezi Klinik Konumu</span>
         </div>
-<div class="service-item">
-          <span class="service-num">03</span>
-          <div>
-            <h3>Randevu &amp; Tedavi Planlama</h3>
-            <p>Şikayet ve beklentinize göre net adım adım randevu akışı.</p>
-          </div>
-        </div>
+        <div class="metric">
+          <strong id="todayMetric">—</strong>
+          <span>Bugünkü Çalışma Saati</span>
         </div>
       </div>
     </section>
 
-    <section id="saatler" class="section">
-      <div class="wrap info-grid">
-        <div>
-          <div class="section-label">Çalışma Düzeni</div>
-          <h2 style="margin-bottom:20px;">Çalışma Saatleri</h2>
+    <section id="tedaviler" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="section-label">Klinik Uygulamalar</div>
+            <h2>Öne çıkan tedavi alanları</h2>
+          </div>
+          <p class="section-sub">İlk muayene sonrasında ihtiyaçlarınıza uygun tedavi adımları net biçimde planlanır ve süreç hakkında detaylı bilgi paylaşılır.</p>
+        </div>
+        <div class="treat-grid">
+          <article class="treat-card">
+          <div class="treat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+          <h3>Kapsamlı Diş Muayenesi</h3>
+          <p>Ağız, diş ve diş eti sağlığının bütüncül klinik değerlendirmesi ve tedavi planı.</p>
+        </article>
+<article class="treat-card">
+          <div class="treat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg></div>
+          <h3>Estetik Gülüş Tasarımı</h3>
+          <p>Diş formu, rengi ve yüz oranına uyumlu doğal estetik çözümler.</p>
+        </article>
+<article class="treat-card">
+          <div class="treat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"/></svg></div>
+          <h3>İmplant &amp; Cerrahi Planlama</h3>
+          <p>Eksik dişler için fonksiyonel ve uzun ömürlü implant değerlendirmesi.</p>
+        </article>
+<article class="treat-card">
+          <div class="treat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+          <h3>Diş Taşı Temizliği &amp; Bakım</h3>
+          <p>Diş eti sağlığını destekleyen profesyonel temizlik ve koruyucu bakım.</p>
+        </article>
+<article class="treat-card">
+          <div class="treat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg></div>
+          <h3>Restoratif &amp; Kanal Tedavisi</h3>
+          <p>Ağrıyı gideren ve doğal dişi korumayı hedefleyen güncel yaklaşımlar.</p>
+        </article>
+<article class="treat-card">
+          <div class="treat-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8h6.1l-4.9 3.6 1.9 5.8-5-3.6-5 3.6 1.9-5.8-4.9-3.6h6.1z"/></svg></div>
+          <h3>Hızlı Randevu &amp; Takip</h3>
+          <p>Bekleme süresini azaltan planlı randevu ve tedavi sonrası kontrol süreci.</p>
+        </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="konum" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="section-label">Ziyaret Bilgileri</div>
+            <h2>Çalışma saatleri ve ulaşım</h2>
+          </div>
+          <p class="section-sub">Güncel haftalık çalışma düzenimiz ve Google Haritalar üzerinden tek tıkla yol tarifi.</p>
+        </div>
+        <div class="loc-grid">
           <table class="hours">
             <tbody>
               <tr data-day="Pazartesi"><th>Pazartesi</th><td>Kapalı</td></tr>
@@ -532,24 +673,47 @@
 <tr data-day="Pazar"><th>Pazar</th><td>Kapalı</td></tr>
             </tbody>
           </table>
+          <div class="map-card">
+            <iframe class="map-frame" title="Çağdaş Kul Diş Kliniği - Ataşehir Gülüş Tasarımı Harita" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=%C3%87a%C4%9Fda%C5%9F%20Kul%20Di%C5%9F%20Klini%C4%9Fi%20-%20Ata%C5%9Fehir%20G%C3%BCl%C3%BC%C5%9F%20Tasar%C4%B1m%C4%B1%20Barbaros%2C%20Mor%20Sumbul%20Sokagi%20Deluxia%20Palace%20No%3A%205A%20Kat%20%3A%205%20Daire%20%3A%20149%2C%2034746%20Ata%C5%9Fehir/%C4%B0stanbul%2C%20T%C3%BCrkiye&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+            <div class="map-details">
+              <div>
+                <strong>Adres</strong>
+                <p>Barbaros, Mor Sumbul Sokagi Deluxia Palace No: 5A Kat : 5 Daire : 149, 34746 Ataşehir/İstanbul, Türkiye</p>
+              </div>
+              <div>
+                <strong>Telefon</strong>
+                <p><a href="tel:+902162340037">+90 216 234 00 37</a></p>
+              </div>
+              <div class="actions" style="margin-top:4px;">
+                <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%87a%C4%9Fda%C5%9F%20Kul%20Di%C5%9F%20Klini%C4%9Fi%20-%20Ata%C5%9Fehir%20G%C3%BCl%C3%BC%C5%9F%20Tasar%C4%B1m%C4%B1&amp;query_place_id=ChIJef_YSZPPyhQR64b3mb7hhN4" target="_blank" rel="noopener">Google Haritalar'da Yol Tarifi Al</a>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="location-box">
-          <div class="section-label" style="margin-bottom:0;">Adres &amp; Ulaşım</div>
-          <div class="info-row">
-            <strong>Açık Adres</strong>
-            <p>Barbaros, Mor Sumbul Sokagi Deluxia Palace No: 5A Kat : 5 Daire : 149, 34746 Ataşehir/İstanbul, Türkiye</p>
+      </div>
+    </section>
+
+    <section id="sss" class="section">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <div class="section-label">Sıkça Sorulan Sorular</div>
+            <h2>Randevu öncesi merak edilenler</h2>
           </div>
-          <div class="info-row">
-            <strong>Telefon</strong>
-            <p><a href="tel:+902162340037">+90 216 234 00 37</a></p>
-          </div>
-          <div class="info-row">
-            <strong>Google Değerlendirmesi</strong>
-            <p>4.9 / 5 (228 doğrulanmış yorum)</p>
-          </div>
-          <div class="actions" style="margin-top:6px;">
-            <a class="btn btn-primary" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%87a%C4%9Fda%C5%9F%20Kul%20Di%C5%9F%20Klini%C4%9Fi%20-%20Ata%C5%9Fehir%20G%C3%BCl%C3%BC%C5%9F%20Tasar%C4%B1m%C4%B1&amp;query_place_id=ChIJef_YSZPPyhQR64b3mb7hhN4" target="_blank" rel="noopener">Google Haritalar'da Yol Tarifi Al</a>
-          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>İlk muayene için nasıl randevu alabilirim?</summary>
+            <p>+90 216 234 00 37 numaralı telefondan doğrudan arayabilir, WhatsApp üzerinden yazabilir veya aşağıdaki randevu formunu doldurarak geri arama talep edebilirsiniz.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Kliniğiniz hangi saatler arasında açık?</summary>
+            <p>Haftalık güncel çalışma saatlerimizi yukarıdaki Çalışma Saatleri tablosundan inceleyebilir, bugün için açık saat durumunu sayfanın üst kısmından görebilirsiniz.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Kliniğe ulaşım ve açık adres bilgisi nedir?</summary>
+            <p>Kliniğimiz Barbaros, Mor Sumbul Sokagi Deluxia Palace No: 5A Kat : 5 Daire : 149, 34746 Ataşehir/İstanbul, Türkiye adresinde yer almaktadır. Yukarıdaki "Google Haritalar'da Yol Tarifi Al" düğmesiyle doğrudan navigasyon başlatabilirsiniz.</p>
+          </details>
         </div>
       </div>
     </section>
@@ -557,26 +721,49 @@
     <section id="randevu" class="form-band">
       <div class="wrap form-grid">
         <div>
-          <div class="section-label">Hızlı İletişim</div>
-          <h2>Geri arama veya randevu talebi bırakın</h2>
-          <p class="section-desc">Adınızı ve telefon numaranızı bırakın; uygun saatler için kliniğimizle iletişime geçelim veya talebinizi doğrudan WhatsApp üzerinden iletin.</p>
+          <div class="section-label">Online Ön Kayıt</div>
+          <h2>Randevu veya geri arama talebi oluşturun</h2>
+          <p class="section-sub">Bilgilerinizi bırakın; uygun saatler için sizi arayalım veya seçtiğiniz bilgilerle doğrudan WhatsApp sohbetini başlatın.</p>
         </div>
         <div class="form-card">
           <form id="randevuForm" novalidate>
-            <div class="field">
-              <label for="ad">Ad Soyad</label>
-              <input id="ad" name="ad" type="text" placeholder="Örn. Ayşe Yılmaz" required>
+            <div class="form-row">
+              <div class="field">
+                <label for="ad">Ad Soyad</label>
+                <input id="ad" name="ad" type="text" placeholder="Örn. Ayşe Yılmaz" required>
+              </div>
+              <div class="field">
+                <label for="tel">Telefon</label>
+                <input id="tel" name="tel" type="tel" placeholder="05XX XXX XX XX" required>
+              </div>
             </div>
-            <div class="field">
-              <label for="tel">Telefon Numaranız</label>
-              <input id="tel" name="tel" type="tel" placeholder="05XX XXX XX XX" required>
+            <div class="form-row">
+              <div class="field">
+                <label for="hizmet">İlgilendiğiniz Alan</label>
+                <select id="hizmet" name="hizmet">
+                  <option value="Genel Diş Muayenesi">Genel Diş Muayenesi</option>
+                  <option value="Estetik Gülüş Tasarımı">Estetik Gülüş Tasarımı</option>
+                  <option value="İmplant & Cerrahi">İmplant &amp; Cerrahi</option>
+                  <option value="Ortodonti / Şeffaf Plak">Ortodonti / Şeffaf Plak</option>
+                  <option value="Diş Temizliği & Bakım">Diş Temizliği &amp; Bakım</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="vakit">Uygun Vakit</label>
+                <select id="vakit" name="vakit">
+                  <option value="Sabah (09:00 - 12:30)">Sabah (09:00 - 12:30)</option>
+                  <option value="Öğle (12:30 - 16:00)">Öğle (12:30 - 16:00)</option>
+                  <option value="Akşamüstü (16:00 sonrası)">Akşamüstü (16:00 sonrası)</option>
+                </select>
+              </div>
             </div>
             <div class="field">
               <label for="not">Kısa Not (İsteğe bağlı)</label>
-              <textarea id="not" name="not" placeholder="Örn. Ön muayene için öğleden sonra uygunum."></textarea>
+              <textarea id="not" name="not" placeholder="Kısaca şikayetinizi veya tercih ettiğiniz günü belirtebilirsiniz."></textarea>
             </div>
             <div class="form-actions">
               <button type="submit" class="btn btn-light">Talebi Gönder</button>
+              <button type="button" id="waSendBtn" class="btn btn-wa-dark">WhatsApp ile İlet</button>
             </div>
             <div id="formMsg" class="form-msg" role="status" aria-live="polite"></div>
           </form>
@@ -588,7 +775,7 @@
   <footer>
     <div class="wrap footer-inner">
       <span>Çağdaş Kul Diş Kliniği - Ataşehir Gülüş Tasarımı · Ataşehir, İstanbul</span>
-      <span><a href="https://www.google.com/maps/search/?api=1&amp;query=%C3%87a%C4%9Fda%C5%9F%20Kul%20Di%C5%9F%20Klini%C4%9Fi%20-%20Ata%C5%9Fehir%20G%C3%BCl%C3%BC%C5%9F%20Tasar%C4%B1m%C4%B1&amp;query_place_id=ChIJef_YSZPPyhQR64b3mb7hhN4" target="_blank" rel="noopener">Google Haritalar Kaydı</a></span>
+      <span><a href="https://www.google.com/maps/search/?api=1&amp;query=%C3%87a%C4%9Fda%C5%9F%20Kul%20Di%C5%9F%20Klini%C4%9Fi%20-%20Ata%C5%9Fehir%20G%C3%BCl%C3%BC%C5%9F%20Tasar%C4%B1m%C4%B1&amp;query_place_id=ChIJef_YSZPPyhQR64b3mb7hhN4" target="_blank" rel="noopener">Google Haritalar Profili</a></span>
     </div>
   </footer>
 
@@ -601,23 +788,25 @@
     (function() {
       const hoursData = [{"day": "Pazartesi", "hours": "Kapalı"}, {"day": "Salı", "hours": "10:30 to 19:00"}, {"day": "Çarşamba", "hours": "10:30 to 19:00"}, {"day": "Perşembe", "hours": "09:00 to 17:00"}, {"day": "Cuma", "hours": "10:30 to 19:00"}, {"day": "Cumartesi", "hours": "10:00 to 19:30"}, {"day": "Pazar", "hours": "Kapalı"}];
       const daysTr = ['Pazar', 'Pazartesi', 'Salı', 'Çarşamba', 'Perşembe', 'Cuma', 'Cumartesi'];
-      const now = new Date();
-      const todayName = daysTr[now.getDay()];
-      const rows = document.querySelectorAll('table.hours tr[data-day]');
-      rows.forEach(r => {
+      const todayName = daysTr[new Date().getDay()];
+      document.querySelectorAll('table.hours tr[data-day]').forEach(r => {
         if (r.getAttribute('data-day') === todayName) r.classList.add('today');
       });
       const statusEl = document.getElementById('liveStatus');
+      const metricEl = document.getElementById('todayMetric');
       const todayEntry = hoursData.find(h => h.day === todayName);
-      if (statusEl && todayEntry) {
-        const txt = (todayEntry.hours || '').toLowerCase();
-        if (txt.includes('kapalı')) {
-          statusEl.textContent = 'Bugün Kapalı';
-          statusEl.classList.add('closed');
-        } else if (txt.includes('24 saat')) {
-          statusEl.textContent = '24 Saat Açık';
+      if (todayEntry) {
+        const raw = (todayEntry.hours || '').replace(' to ', '–');
+        const low = raw.toLowerCase();
+        if (low.includes('kapalı')) {
+          if (statusEl) { statusEl.textContent = 'Bugün Kapalı'; statusEl.classList.add('closed'); }
+          if (metricEl) metricEl.textContent = 'Kapalı';
+        } else if (low.includes('24 saat')) {
+          if (statusEl) statusEl.textContent = '24 Saat Açık';
+          if (metricEl) metricEl.textContent = '24 Saat';
         } else {
-          statusEl.textContent = 'Bugün: ' + todayEntry.hours.replace(' to ', '–');
+          if (statusEl) statusEl.textContent = 'Bugün Açık · ' + raw;
+          if (metricEl) metricEl.textContent = raw;
         }
       }
 
@@ -636,6 +825,20 @@
         msg.className = 'form-msg ok';
         form.reset();
       });
+
+      const waBtn = document.getElementById('waSendBtn');
+      const waDigits = '902162340037';
+      if (waBtn && waDigits) {
+        waBtn.addEventListener('click', function() {
+          const ad = document.getElementById('ad').value.trim() || 'Misafir';
+          const tel = document.getElementById('tel').value.trim();
+          const hizmet = document.getElementById('hizmet').value;
+          const vakit = document.getElementById('vakit').value;
+          const notVal = document.getElementById('not').value.trim();
+          const text = 'Merhaba, ' + ad + (tel ? ' (' + tel + ')' : '') + ' — ' + hizmet + ' için ' + vakit + ' randevu bilgisi almak istiyorum.' + (notVal ? ' Not: ' + notVal : '');
+          window.open('https://wa.me/' + waDigits + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
+        });
+      }
     })();
   </script>
 </body>
